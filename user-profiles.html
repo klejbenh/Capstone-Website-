@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!---->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ Flow Engine | User Profiles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="user-profiles.css">
+</head>
+<body data-page="user-profiles">
+  <div class="page-shell">
+    <header class="hero compact-hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">UP</span>
+          <div>
+            <p class="eyebrow">Backend Planning Page</p>
+            <h1>User Profiles</h1>
+          </div>
+        </div>
+
+        <div class="nav-actions">
+          <div class="page-tabs" aria-label="Site navigation">
+            <a href="index.html">Home</a>
+            <a href="pipeline.html">Pipeline</a>
+            <a href="modules.html">Modules</a>
+            <a href="analysis.html">Analysis</a>
+            <a href="integration.html">Backend</a>
+            <a href="user-profiles.html">Users</a>
+            <a href="team.html">Team</a>
+          </div>
+          <a class="ghost-button spotify-button" href="https://accounts.spotify.com/login" target="_blank" rel="noreferrer">Login to Spotify</a>
+        </div>
+      </nav>
+
+      <section class="hero-copy">
+        <p class="pill">Who This Backend Serves</p>
+        <h2>Two users, two different reasons for wanting better sequencing.</h2>
+        <p class="intro">
+          These profiles explain who will use the platform, what they want from it,
+          and how the backend should support their playlist analysis workflow.
+        </p>
+      </section>
+    </header>
+
+    <main class="profiles-grid">
+      <article class="profile-card">
+        <div class="profile-header">
+          <div>
+            <p class="profile-number">User 1</p>
+            <h3>Beginner DJ</h3>
+          </div>
+          <div class="profile-photo" aria-hidden="true">DJ</div>
+        </div>
+        <div class="detail-block">
+          <span class="label">Role of the user</span>
+          <p>
+            A beginner DJ who wants the tool to explain which songs mix well together and which songs do not based on musical features.
+          </p>
+        </div>
+        <div class="detail-block">
+          <span class="label">Goals of the user</span>
+          <ul>
+            <li>Understand which track pairs are good candidates for smooth DJ mixing.</li>
+            <li>See why certain songs may not mix well because of mismatched tempo, key, energy, or other audio features.</li>
+            <li>Use the suggestions to make better decisions while preparing a set.</li>
+          </ul>
+        </div>
+        <div class="detail-block">
+          <span class="label">Tasks of the user for the app</span>
+          <ul>
+            <li>Log in with Spotify and choose a playlist or group of songs to evaluate.</li>
+            <li>Send playlist data to the backend so each possible song transition can be scored.</li>
+            <li>Review mixing suggestions that identify which songs mix well and which songs should be avoided together.</li>
+            <li>Use the feature explanations to understand whether tempo, key, energy, or loudness is causing a strong or weak transition.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="profile-card">
+        <div class="profile-header">
+          <div>
+            <p class="profile-number">User 2</p>
+            <h3>Regular Music Listener</h3>
+          </div>
+          <div class="profile-photo" aria-hidden="true">ML</div>
+        </div>
+        <div class="detail-block">
+          <span class="label">Role of the user</span>
+          <p>
+            A regular music listener who uses the tool for playlist sequencing by submitting a playlist and receiving the best order for that playlist.
+          </p>
+        </div>
+        <div class="detail-block">
+          <span class="label">Goals of the user</span>
+          <ul>
+            <li>Input an existing playlist and get back a better sequence automatically.</li>
+            <li>Enjoy smoother song-to-song flow without needing to understand the technical audio features.</li>
+            <li>Use the reordered playlist for everyday listening, workouts, studying, driving, or parties.</li>
+          </ul>
+        </div>
+        <div class="detail-block">
+          <span class="label">Tasks of the user for the app</span>
+          <ul>
+            <li>Log in with Spotify and select the playlist they want sequenced.</li>
+            <li>Submit the playlist to the backend for transition scoring and ordering.</li>
+            <li>Receive the best sequence for the playlist based on overall flow.</li>
+            <li>Listen to the reordered playlist without needing to review detailed mixing explanations.</li>
+          </ul>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
